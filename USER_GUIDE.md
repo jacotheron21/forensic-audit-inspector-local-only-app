@@ -4,7 +4,11 @@
 
 ## What you need
 
-- The **desktop app** installed or running from development (`npm start`).
+- The **Forensic Audit Inspector** desktop app, either:
+  - **Windows:** installed with **`Forensic Audit Inspector Setup <version>.exe`** (double-click the installer, then open the app from the **Start menu** or a shortcut), **or**
+  - **Portable Windows build:** run the portable **`.exe`** from your release folder if you use that instead of the installer, **or**
+  - **Development:** running from source with **`npm start`** (requires Node.js — see [SETUP.md](./SETUP.md)).
+- **macOS:** install from the **`.dmg`** or **`.zip`** your team provides, then open the app from **Applications** (or the folder you unpacked to).
 - Files you are allowed to analyze under your organization’s rules.
 
 ## Main window overview
