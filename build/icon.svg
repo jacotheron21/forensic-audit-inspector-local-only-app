@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="tile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+    <linearGradient id="glassShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="880" height="880" rx="200" ry="200" fill="url(#tile)"/>
+  <rect x="72" y="72" width="880" height="880" rx="200" ry="200" fill="none" stroke="#0f766e" stroke-width="4" opacity="0.35"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="440" cy="440" r="168" stroke="#f0fdfa" stroke-width="44"/>
+    <path d="M560 560 L748 748" stroke="#f0fdfa" stroke-width="52"/>
+    <path d="M380 440 H500 M440 380 V500" stroke="#99f6e4" stroke-width="20" opacity="0.45"/>
+  </g>
+  <ellipse cx="360" cy="360" rx="120" ry="100" fill="url(#glassShine)" transform="rotate(-28 440 440)"/>
+</svg>

@@ -1,0 +1,75 @@
+{
+  "name": "forensic-audit-inspector",
+  "version": "1.0.0",
+  "description": "Local forensic metadata extraction for audit and tamper verification (Electron, exiftool)",
+  "main": "out/main/index.js",
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "start": "electron-vite dev",
+    "dev": "electron-vite dev",
+    "build": "node scripts/make-installer-ico.mjs && electron-vite build && electron-builder",
+    "build:dir": "node scripts/make-installer-ico.mjs && electron-vite build && electron-builder --dir",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "exiftool-vendored": "^29.0.0",
+    "pdfkit": "^0.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "^41.0.4",
+    "electron-builder": "^26.8.2",
+    "electron-vite": "^5.0.0",
+    "png-to-ico": "^3.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.8.2",
+    "vite": "^7.1.0"
+  },
+  "build": {
+    "appId": "com.forensic.audit-inspector",
+    "productName": "Forensic Audit Inspector",
+    "icon": "build/icon.png",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**",
+      "build/icon.png",
+      "build/icon.ico",
+      "build/larger.icon.ico"
+    ],
+    "asarUnpack": [
+      "node_modules/exiftool-vendored/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.utilities",
+      "target": [
+        "dmg",
+        "zip"
+      ]
+    },
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "installerIcon": "installerIcon.ico",
+      "uninstallerIcon": "installerIcon.ico",
+      "installerHeaderIcon": "installerIcon.ico"
+    }
+  }
+}
