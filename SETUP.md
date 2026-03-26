@@ -8,6 +8,8 @@
 | **npm** | Comes with Node. |
 | **OS** | Windows and macOS are primary targets; **macOS installers** must be built on macOS (or macOS CI). |
 
+**End users on Windows** who only run a packaged build do **not** need Node or these steps: run **`Forensic Audit Inspector Setup <version>.exe`**, complete the installer, then start the app from the **Start menu**. See **[USER_GUIDE.md](./USER_GUIDE.md)**.
+
 ## Install dependencies
 
 ```bash

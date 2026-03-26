@@ -34,10 +34,21 @@ Diagrams use [Mermaid](https://mermaid.js.org/); they render on GitHub, GitLab, 
 
 ## Requirements
 
-- **Node.js** `^20.19.0` or `>=22.12.0` (see `package.json` `engines`).
+- **Node.js** `^20.19.0` or `>=22.12.0` (see `package.json` `engines`) — **only if you develop or build from source**.
 - **Windows** and **macOS** desktop targets are supported via Electron; **macOS installers** must be built on a Mac (or macOS CI).
 
-## Getting started
+## Install on Windows (end users)
+
+If you have a **Windows installer** (NSIS **`Forensic Audit Inspector Setup <version>.exe`** from a build or a copy someone gave you):
+
+1. Run the **`.exe`** and follow the prompts (install location, shortcuts, etc.).
+2. Start the app from the **Start menu** or the desktop shortcut, if you chose one during setup.
+
+You do **not** need Node.js or this repository to use the installed app. For a **portable** build, use the separate portable **`.exe`** from the same release folder if provided — it runs without a full install.
+
+See **[USER_GUIDE.md](./USER_GUIDE.md)** for how to use the application after it is installed.
+
+## Getting started (development)
 
 ```bash
 npm install
